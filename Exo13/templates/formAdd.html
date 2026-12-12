@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ajout d'une personne</title>
+</head>
+<body>
+  <form method="POST" action="/addPerson">
+    <label for="form_nom">Nom:</label>
+    <input type="text" id="form_nom" name="valNom" required>
+    <br><br>
+
+    <label for="form_prenom">Prénom:</label>
+    <input type="text" id="form_prenom" name="valPrenom" required>
+    <br><br>
+
+    <label for="form_points">points:</label>
+    <input type="number" step="any" id="form_points" name="valPoints" required>
+    <br><br>
+
+    <button type="submit">Insérer</button>
+  </form>
+</body>
+</html>

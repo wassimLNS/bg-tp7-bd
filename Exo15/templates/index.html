@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Liste des personnes</title>
+</head>
+<body>
+  <h1>Result:</h1>
+
+  <table border="1">
+    <tr>
+      <th>id</th>
+      <th>nom</th>
+      <th>prenom</th>
+      <th>points</th>
+    </tr>
+    {% for row in data %}
+    <tr>
+      <td>{{ row[0] }}</td>
+      <td>{{ row[1] }}</td>
+      <td>{{ row[2] }}</td>
+      <td>{{ row[3] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

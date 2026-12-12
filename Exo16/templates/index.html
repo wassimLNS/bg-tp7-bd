@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini-App Personnes</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Liste des personnes</h1>
+  <div class="actions">
+    <a href="/formAdd">Ajouter</a>
+    <a href="/formUpdate">Modifier</a>
+    <a href="/formDelete">Supprimer</a>
+    <a href="/dataJson">JSON</a>
+  </div>
+  <br>
+
+  <table>
+    <tr>
+      <th>N°</th>
+      <th>Nom</th>
+      <th>Prénom</th>
+      <th>Points</th>
+    </tr>
+    {% for row in data %}
+    <tr>
+      <td>{{ row[0] }}</td>
+      <td>{{ row[1] }}</td>
+      <td>{{ row[2] }}</td>
+      <td>{{ row[3] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <p>{{ data|length }} ligne(s)</p>
+  <p>Total point(s) = {{ total_points }}</p>
+</body>
+</html>
